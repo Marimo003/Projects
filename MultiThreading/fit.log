@@ -1,0 +1,180 @@
+
+
+*******************************************************************************
+Fri Feb 27 06:17:08 2026
+
+
+FIT:    data read from '-' using 1:2
+        format = x:z
+        #datapoints = 6
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f4(x)
+	f4(x)  = a4*x  + b4
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a4            b4           
+   0 1.0100984948e+14   0.00e+00  2.90e+06    1.000000e+00   1.000000e+00
+   4 4.3496873614e+00  -7.74e-01  2.90e+02    1.245067e-06   9.999993e-01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 4.34969
+rel. change during last iteration : -7.74262e-06
+
+degrees of freedom    (FIT_NDF)                        : 4
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.0428
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.08742
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a4              = 1.24507e-06      +/- 1.163e-07    (9.339%)
+b4              = 0.999999         +/- 0.4771       (47.71%)
+
+correlation matrix of the fit parameters:
+                a4     b4     
+a4              1.000 
+b4             -0.451  1.000 
+
+
+*******************************************************************************
+Fri Feb 27 06:17:08 2026
+
+
+FIT:    data read from '-' using 1:2
+        format = x:z
+        #datapoints = 6
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f6(x)
+	f6(x)  = a6*x  + b6
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a6            b6           
+   0 1.0100985731e+14   0.00e+00  2.90e+06    1.000000e+00   1.000000e+00
+   4 4.4050123160e+00  -7.66e-01  2.90e+02    1.206300e-06   9.999993e-01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 4.40501
+rel. change during last iteration : -7.6643e-06
+
+degrees of freedom    (FIT_NDF)                        : 4
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.04941
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.10125
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a6              = 1.2063e-06       +/- 1.17e-07     (9.7%)
+b6              = 0.999999         +/- 0.4801       (48.01%)
+
+correlation matrix of the fit parameters:
+                a6     b6     
+a6              1.000 
+b6             -0.451  1.000 
+
+
+*******************************************************************************
+Fri Feb 27 06:17:08 2026
+
+
+FIT:    data read from '-' using 1:2
+        format = x:z
+        #datapoints = 6
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f8(x)
+	f8(x)  = a8*x  + b8
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a8            b8           
+   0 1.0101010719e+14   0.00e+00  2.90e+06    1.000000e+00   1.000000e+00
+   4 3.8618040240e+00  -8.13e-01  2.90e+02   -3.059476e-08   9.999995e-01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 3.8618
+rel. change during last iteration : -8.12556e-06
+
+degrees of freedom    (FIT_NDF)                        : 4
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.982574
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.965451
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a8              = -3.05948e-08     +/- 1.096e-07    (358.1%)
+b8              = 0.999999         +/- 0.4495       (44.95%)
+
+correlation matrix of the fit parameters:
+                a8     b8     
+a8              1.000 
+b8             -0.451  1.000 
+
+
+*******************************************************************************
+Fri Feb 27 06:17:08 2026
+
+
+FIT:    data read from '-' using 1:2
+        format = x:z
+        #datapoints = 6
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f10(x)
+	f10(x) = a10*x + b10
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a10           b10          
+   0 1.0100983847e+14   0.00e+00  2.90e+06    1.000000e+00   1.000000e+00
+   4 4.5267730316e+00  -7.49e-01  2.90e+02    1.299582e-06   9.999993e-01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 4.52677
+rel. change during last iteration : -7.49139e-06
+
+degrees of freedom    (FIT_NDF)                        : 4
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.06381
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.13169
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a10             = 1.29958e-06      +/- 1.186e-07    (9.127%)
+b10             = 0.999999         +/- 0.4867       (48.67%)
+
+correlation matrix of the fit parameters:
+                a10    b10    
+a10             1.000 
+b10            -0.451  1.000 
+
+
+*******************************************************************************
+Fri Feb 27 06:17:08 2026
+
+
+FIT:    data read from '-' using 1:2
+        format = x:z
+        #datapoints = 6
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f100(x)
+	f100(x)= a100*x + b100
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a100          b100         
+   0 1.0100979934e+14   0.00e+00  2.90e+06    1.000000e+00   1.000000e+00
+   4 4.8990396211e+00  -7.00e-01  2.90e+02    1.493289e-06   9.999993e-01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 4.89904
+rel. change during last iteration : -7.00274e-06
+
+degrees of freedom    (FIT_NDF)                        : 4
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.10669
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.22476
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a100            = 1.49329e-06      +/- 1.234e-07    (8.263%)
+b100            = 0.999999         +/- 0.5063       (50.63%)
+
+correlation matrix of the fit parameters:
+                a100   b100   
+a100            1.000 
+b100           -0.451  1.000 
